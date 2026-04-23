@@ -47,6 +47,7 @@ Requirements:
 - Python 3.10+
 
 Run program:
+cd Bill_analyzer
 python main.py
 
 INPUT FORMAT (CSV)
