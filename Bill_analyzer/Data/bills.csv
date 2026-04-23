@@ -1,0 +1,60 @@
+date,category,amount,description
+2025-01-01,food,25.5,McDonalds
+2025-01-02,transport,10,Uber
+2025-01-03,food,200,Restaurant
+2025-01-04,shopping,300,Shoes
+2025-01-05,utilities,150,Electricity bill
+2025-01-06,entertainment,50,Movie tickets
+2025-01-07,food,15,Cafe
+2025-01-08,transport,20,Gas 
+2025-01-09,shopping,100,Clothes
+2025-01-10,utilities,80,Water bill
+2025-01-11,entertainment,120,Concert
+2025-01-12,food,30,Grocery store
+2025-01-13,transport,5,Bus ticket
+2025-01-14,shopping,250,Electronics
+2025-01-15,utilities,200,Internet bill
+2025-01-16,entertainment,70,Theater
+2025-01-17,food,10,Fast food
+2025-01-18,transport,15,Taxi
+2025-01-19,shopping,50,Books
+2025-01-20,utilities,100,Gas bill
+2025-01-21,entertainment,90,Amusement park
+2025-01-22,food,40,Restaurant
+2025-01-23,transport,25,Train ticket
+2025-01-24,shopping,150,Home decor
+2025-01-25,utilities,120,Cable bill
+2025-01-26,entertainment,60,Concert
+2025-01-27,food,20,Cafe
+2025-01-28,transport,30,Car rental
+2025-01-29,shopping,200,Clothes
+2025-01-30,utilities,180,Electricity bill
+2025-01-31,entertainment,80,Movie tickets
+2025-02-01,food,35,Grocery store
+2025-02-02,transport,10,Bus ticket
+2025-02-03,shopping,100,Books
+2025-02-04,utilities,90,Water bill
+2025-02-05,entertainment,150,Concert
+2025-02-06,food,25,Cafe
+2025-02-07,transport,20,Gas
+2025-02-08,shopping,250,Electronics
+2025-02-09,utilities,200,Internet bill
+2025-02-10,entertainment,70,Theater
+2025-02-11,food,15,Fast food
+2025-02-12,transport,15,Taxi
+2025-02-13,shopping,50,Books
+2025-02-14,utilities,100,Gas bill
+2025-02-15,entertainment,90,Amusement park
+2025-02-16,food,40,Restaurant
+2025-02-17,transport,25,Train ticket
+2025-02-18,shopping,150,Home decor
+2025-02-19,utilities,120,Cable bill
+2025-02-20,entertainment,60,Concert
+2025-02-21,food,20,Cafe
+2025-02-22,transport,30,Car rental
+2025-02-23,shopping,200,Clothes
+2025-02-24,utilities,180,Electricity bill
+2025-02-25,entertainment,80,Movie tickets
+2025-02-26,food,35,Grocery store
+2025-02-27,transport,10,Bus ticket
+2025-02-28,shopping,100,Books
