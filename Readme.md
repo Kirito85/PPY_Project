@@ -39,22 +39,6 @@ PYTHON CONCEPTS USED
 - Exception handling (custom exceptions)
 - Context managers (with statement)
 
-PROJECT STRUCTURE
-
-bill_analyzer/
-│
-├── main.py              → CLI menu (program entry point)
-├── bill.py              → Bill class definition
-├── analyzer.py         → Data analysis logic
-├── utils.py            → Helpers, decorator, regex validation
-├── storage.py          → File loading & JSON export
-├── exceptions.py       → Custom exceptions
-│
-├── data/
-│   ├── bills.csv       → Input dataset
-│   └── report.json     → Generated output report
-│
-└── README.txt
 
 HOW TO RUN
 
